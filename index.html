@@ -1,24 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Mohammed Islam | Software Developer</title>
-<style>
-:root{--bg:#07111f;--panel:#0d1b2a;--text:#e8f0fb;--muted:#9fb0c5;--accent:#50e3c2;--accent2:#5aa9ff;--line:#20324a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 80% 0,#12355c 0,transparent 32%),var(--bg);color:var(--text);line-height:1.6}a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}nav{position:sticky;top:0;z-index:5;background:#07111fd9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.5px}.brand span{color:var(--accent)}.links{display:flex;gap:22px}.links a{text-decoration:none;color:var(--muted);font-size:.93rem}.hero{min-height:72vh;display:grid;align-items:center;padding:70px 0}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.92;margin:.15em 0}.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;color:transparent}.hero p{max-width:650px;color:var(--muted);font-size:1.13rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:750;border:1px solid var(--line)}.primary{background:var(--accent);color:#04100e;border-color:var(--accent)}section{padding:76px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}.section-head h2{font-size:2rem;margin:0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,#0e1e30,#0a1726);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.2s transform,.2s border-color}.card:hover{transform:translateY(-4px);border-color:#50e3c27a}.card .num{color:var(--accent);font-size:.8rem;font-weight:800}.card h3{margin:.6rem 0 .35rem}.card p{color:var(--muted);font-size:.94rem}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.tag{font-size:.76rem;padding:4px 9px;border:1px solid var(--line);border-radius:999px;color:#bac9da}.project-link{text-decoration:none;font-weight:700;color:var(--accent)}.about{display:grid;grid-template-columns:1.2fr .8fr;gap:35px}.about p{color:var(--muted)}.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:#0e1e30;border:1px solid var(--line);padding:10px 13px;border-radius:10px;color:#cdd9e7}.contact{padding:45px;border-radius:20px;background:linear-gradient(120deg,#0d2339,#123154);border:1px solid #34506b;text-align:center}.contact p{color:#b9c9db}.contact .actions{justify-content:center}footer{text-align:center;color:var(--muted);padding:35px 0 50px;font-size:.88rem}@media(max-width:780px){.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.links a:not(:last-child){display:none}.hero{min-height:65vh}.section-head{display:block}.contact{padding:28px 18px}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Mohammed Islam | Software Developer</title>
+    <style>
+        :root {
+            --bg: #07111f;
+            --panel: #0d1b2a;
+            --text: #e8f0fb;
+            --muted: #9fb0c5;
+            --accent: #50e3c2;
+            --accent2: #5aa9ff;
+            --line: #20324a
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+            background: radial-gradient(circle at 80% 0, #12355c 0, transparent 32%), var(--bg);
+            color: var(--text);
+            line-height: 1.6
+        }
+
+        a {
+            color: inherit
+        }
+
+        .wrap {
+            width: min(1100px, 92%);
+            margin: auto
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            background: #07111fd9;
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid #ffffff12
+        }
+
+        .nav {
+            height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .brand {
+            font-weight: 900;
+            letter-spacing: .5px
+        }
+
+        .brand span {
+            color: var(--accent)
+        }
+
+        .links {
+            display: flex;
+            gap: 22px
+        }
+
+        .links a {
+            text-decoration: none;
+            color: var(--muted);
+            font-size: .93rem
+        }
+
+        .hero {
+            min-height: 72vh;
+            display: grid;
+            align-items: center;
+            padding: 70px 0
+        }
+
+        .eyebrow {
+            color: var(--accent);
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            font-size: .78rem
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 8vw, 6.5rem);
+            line-height: .92;
+            margin: .15em 0
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, var(--accent), var(--accent2));
+            -webkit-background-clip: text;
+            color: transparent
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: var(--muted);
+            font-size: 1.13rem
+        }
+
+        .actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 26px
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 18px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 750;
+            border: 1px solid var(--line)
+        }
+
+        .primary {
+            background: var(--accent);
+            color: #04100e;
+            border-color: var(--accent)
+        }
+
+        section {
+            padding: 76px 0
+        }
+
+        .section-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 28px
+        }
+
+        .section-head h2 {
+            font-size: 2rem;
+            margin: 0
+        }
+
+        .section-head p {
+            color: var(--muted);
+            margin: 0
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .card {
+            background: linear-gradient(145deg, #0e1e30, #0a1726);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 24px;
+            transition: .2s transform, .2s border-color
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #50e3c27a
+        }
+
+        .card .num {
+            color: var(--accent);
+            font-size: .8rem;
+            font-weight: 800
+        }
+
+        .card h3 {
+            margin: .6rem 0 .35rem
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: .94rem
+        }
+
+        .tags {
+            display: flex;
+            gap: 7px;
+            flex-wrap: wrap;
+            margin: 18px 0
+        }
+
+        .tag {
+            font-size: .76rem;
+            padding: 4px 9px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            color: #bac9da
+        }
+
+        .project-link {
+            text-decoration: none;
+            font-weight: 700;
+            color: var(--accent)
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 35px
+        }
+
+        .about p {
+            color: var(--muted)
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px
+        }
+
+        .skill {
+            background: #0e1e30;
+            border: 1px solid var(--line);
+            padding: 10px 13px;
+            border-radius: 10px;
+            color: #cdd9e7
+        }
+
+        .contact {
+            padding: 45px;
+            border-radius: 20px;
+            background: linear-gradient(120deg, #0d2339, #123154);
+            border: 1px solid #34506b;
+            text-align: center
+        }
+
+        .contact p {
+            color: #b9c9db
+        }
+
+        .contact .actions {
+            justify-content: center
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 35px 0 50px;
+            font-size: .88rem
+        }
+
+        @media(max-width:780px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+
+            .about {
+                grid-template-columns: 1fr
+            }
+
+            .links a:not(:last-child) {
+                display: none
+            }
+
+            .hero {
+                min-height: 65vh
+            }
+
+            .section-head {
+                display: block
+            }
+
+            .contact {
+                padding: 28px 18px
+            }
+        }
+    </style>
 </head>
+
 <body>
-<nav><div class="wrap nav"><div class="brand">naz<span>585</span></div><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="https://github.com/naz585" target="_blank" rel="noopener">GitHub ↗</a></div></div></nav>
-<main>
-<section class="hero"><div class="wrap"><div class="eyebrow">Software Developer · Portfolio</div><h1>Mohammed<br><span>Islam.</span></h1><p>I build practical software and web applications, with experience spanning Java, JavaScript, databases, APIs, and user-focused application design.</p><div class="actions"><a class="btn primary" href="#projects">View my work</a><a class="btn" href="https://github.com/naz585" target="_blank" rel="noopener">GitHub profile</a></div></div></section>
-<section id="about"><div class="wrap about"><div><div class="eyebrow">About</div><h2>Building useful software from idea to application.</h2><p>My projects cover desktop software and full-stack web development. I enjoy turning real workflows into clear, functional applications and continuing to expand my technical toolkit.</p></div><div class="card"><div class="num">CURRENT FOCUS</div><h3>Software + practical problem solving</h3><p>Creating projects that combine application logic, data, APIs, and straightforward interfaces.</p></div></div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Featured projects</h2></div><p>Projects from github.com/naz585</p></div><div class="grid">
-<article class="card"><div class="num">01</div><h3>Appointment Scheduler</h3><p>A Java scheduling application for adding, updating, deleting, filtering, and reporting on appointment and customer data.</p><div class="tags"><span class="tag">Java</span><span class="tag">JavaFX</span><span class="tag">MySQL</span></div><a class="project-link" href="https://github.com/naz585/Appointment-scheduler" target="_blank" rel="noopener">View repository →</a></article>
-<article class="card"><div class="num">02</div><h3>Synergy</h3><p>An entertainment web application bringing movie, book, and music resources together with API integrations and Firebase.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">APIs</span><span class="tag">Firebase</span></div><a class="project-link" href="https://github.com/naz585/Synergy" target="_blank" rel="noopener">View repository →</a></article>
-<article class="card"><div class="num">03</div><h3>GOAT Voter</h3><p>A web application designed to help users access information about political candidates and civic resources.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Sequelize</span><span class="tag">Handlebars</span></div><a class="project-link" href="https://github.com/naz585/GOAT-voter" target="_blank" rel="noopener">View repository →</a></article>
-</div></div></section>
-<section id="skills"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Toolkit</div><h2>Technical skills</h2></div></div><div class="skills"><span class="skill">Java</span><span class="skill">JavaFX</span><span class="skill">JavaScript</span><span class="skill">Node.js</span><span class="skill">Express</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">MySQL</span><span class="skill">Sequelize</span><span class="skill">Firebase</span><span class="skill">REST APIs</span><span class="skill">Git / GitHub</span></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div class="eyebrow">Let's connect</div><h2>See more of my work on GitHub.</h2><p>Explore my repositories, code, and ongoing projects.</p><div class="actions"><a class="btn primary" href="https://github.com/naz585" target="_blank" rel="noopener">Visit @naz585 on GitHub</a></div></div></div></section>
-</main><footer><div class="wrap">© <span id="year"></span> Mohammed Islam · Built for naz585</div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+    <nav>
+        <div class="wrap nav">
+            <div class="brand">naz<span>585</span></div>
+            <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a
+                    href="#contact">Contact</a><a href="https://github.com/naz585" target="_blank" rel="noopener">GitHub
+                    ↗</a></div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div class="eyebrow">Software Developer · Portfolio</div>
+                <h1>Mohammed<br><span>Islam.</span></h1>
+                <p>I build practical software and web applications, with experience spanning Java, JavaScript,
+                    databases, APIs, and user-focused application design.</p>
+                <div class="actions"><a class="btn primary" href="#projects">View my work</a><a class="btn"
+                        href="https://github.com/naz585" target="_blank" rel="noopener">GitHub profile</a></div>
+            </div>
+        </section>
+        <section id="about">
+            <div class="wrap about">
+                <div>
+                    <div class="eyebrow">About</div>
+                    <h2>Building useful software from idea to application.</h2>
+                    <p>My projects cover desktop software and full-stack web development. I enjoy turning real workflows
+                        into clear, functional applications and continuing to expand my technical toolkit.</p>
+                </div>
+                <div class="card">
+                    <div class="num">CURRENT FOCUS</div>
+                    <h3>Software + practical problem solving</h3>
+                    <p>Creating projects that combine application logic, data, APIs, and straightforward interfaces.</p>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">Selected work</div>
+                        <h2>Featured projects</h2>
+                    </div>
+                    <p>Projects from github.com/naz585</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <div class="num">01</div>
+                        <h3>Appointment Scheduler</h3>
+                        <p>A Java scheduling application for adding, updating, deleting, filtering, and reporting on
+                            appointment and customer data.</p>
+                        <div class="tags"><span class="tag">Java</span><span class="tag">JavaFX</span><span
+                                class="tag">MySQL</span></div><a class="project-link"
+                            href="https://github.com/naz585/Appointment-scheduler" target="_blank" rel="noopener">View
+                            repository →</a>
+                    </article>
+                    <article class="card">
+                        <div class="num">02</div>
+                        <h3>Synergy</h3>
+                        <p>An entertainment web application bringing movie, book, and music resources together with API
+                            integrations and Firebase.</p>
+                        <div class="tags"><span class="tag">JavaScript</span><span class="tag">APIs</span><span
+                                class="tag">Firebase</span></div><a class="project-link"
+                            href="https://github.com/naz585/Synergy" target="_blank" rel="noopener">View repository
+                            →</a>
+                    </article>
+                    <article class="card">
+                        <div class="num">03</div>
+                        <h3>GOAT Voter</h3>
+                        <p>A web application designed to help users access information about political candidates and
+                            civic resources.</p>
+                        <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span
+                                class="tag">Sequelize</span><span class="tag">Handlebars</span></div><a
+                            class="project-link" href="https://github.com/naz585/GOAT-voter" target="_blank"
+                            rel="noopener">View repository →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">Toolkit</div>
+                        <h2>Technical skills</h2>
+                    </div>
+                </div>
+                <div class="skills"><span class="skill">Java</span><span class="skill">JavaFX</span><span
+                        class="skill">JavaScript</span><span class="skill">Node.js</span><span
+                        class="skill">Express</span><span class="skill">HTML</span><span class="skill">CSS</span><span
+                        class="skill">MySQL</span><span class="skill">Sequelize</span><span
+                        class="skill">Firebase</span><span class="skill">REST APIs</span><span class="skill">Git /
+                        GitHub</span></div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="wrap">
+                <div class="contact">
+                    <div class="eyebrow">Let's connect</div>
+                    <h2>See more of my work on GitHub.</h2>
+                    <p>Explore my repositories, code, and ongoing projects.</p>
+                    <div class="actions"><a class="btn primary" href="https://github.com/naz585" target="_blank"
+                            rel="noopener">Visit @naz585 on GitHub</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">© <span id="year"></span> Mohammed Islam · Built for naz585</div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
